@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 25.8.4.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { font-size: 10pt; font-family: "Liberation Mono", monospace; background: transparent }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;JEENY JEWELERY | Global Silver &amp; Moissanite&lt;/title&gt;
+    &lt;style&gt;
+        :root {
+            --primary: #1a1a1a;
+            --accent: #d4af37; /* Gold/Silver touch */
+            --light: #f9f9f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', serif;
+            margin: 0;
+            background-color: white;
+            color: var(--primary);
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            background: white;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .nav-links a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: var(--primary);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: #e0e0e0; /* Placeholder for a 4K jewelry image */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            flex-direction: column;
+            background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1515562141207-7a18b5ce33c7?q=80&amp;w=2070&amp;auto=format&amp;fit=crop');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Product Grid */
+        .container {
+            padding: 50px 5%;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            text-align: center;
+            transition: 0.3s;
+            border: 1px solid transparent;
+            padding-bottom: 20px;
+        }
+
+        .product-card:hover {
+            border: 1px solid #eee;
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 300px;
+            background: #f4f4f4;
+            object-fit: cover;
+        }
+
+        .price {
+            color: #777;
+            font-weight: bold;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #444;
+        }
+
+        footer {
+            background: var(--light);
+            padding: 40px 5%;
+            text-align: center;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+    &lt;nav&gt;
+        &lt;div class=&quot;logo&quot;&gt;JEENY&lt;/div&gt;
+        &lt;div class=&quot;nav-links&quot;&gt;
+            &lt;a href=&quot;#&quot;&gt;Collections&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Moissanite&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;About&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;
+        &lt;/div&gt;
+    &lt;/nav&gt;
+
+    &lt;header class=&quot;hero&quot;&gt;
+        &lt;h1&gt;Pure Silver. Timeless Sparkle.&lt;/h1&gt;
+        &lt;p&gt;Handcrafted Moissanite for the International Market&lt;/p&gt;
+        &lt;a href=&quot;#shop&quot; class=&quot;btn&quot;&gt;Explore Collection&lt;/a&gt;
+    &lt;/header&gt;
+
+    &lt;div class=&quot;container&quot; id=&quot;shop&quot;&gt;
+        &lt;h2 style=&quot;text-align: center; margin-bottom: 40px;&quot;&gt;Featured Pieces&lt;/h2&gt;
+        &lt;div class=&quot;grid&quot;&gt;
+            &lt;!-- Product 1 --&gt;
+            &lt;div class=&quot;product-card&quot;&gt;
+                &lt;img src=&quot;https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&amp;w=600&quot; alt=&quot;Ring&quot; class=&quot;product-image&quot;&gt;
+                &lt;h3&gt;Moissanite Solitaire&lt;/h3&gt;
+                &lt;p class=&quot;price&quot;&gt;$299.00&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;!-- Product 2 --&gt;
+            &lt;div class=&quot;product-card&quot;&gt;
+                &lt;img src=&quot;https://images.unsplash.com/photo-1535633302703-b0703af2954a?q=80&amp;w=600&quot; alt=&quot;Necklace&quot; class=&quot;product-image&quot;&gt;
+                &lt;h3&gt;Sterling Silver Chain&lt;/h3&gt;
+                &lt;p class=&quot;price&quot;&gt;$149.00&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;!-- Product 3 --&gt;
+            &lt;div class=&quot;product-card&quot;&gt;
+                &lt;img src=&quot;https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&amp;w=600&quot; alt=&quot;Earrings&quot; class=&quot;product-image&quot;&gt;
+                &lt;h3&gt;Brilliant Cut Studs&lt;/h3&gt;
+                &lt;p class=&quot;price&quot;&gt;$199.00&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;&amp;copy; 2026 JEENY JEWELERY. Shipping to USA, Middle East, and Asia.&lt;/p&gt;
+    &lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
